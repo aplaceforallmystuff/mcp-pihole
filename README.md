@@ -32,7 +32,7 @@ If you're running Pi-hole on your network, this MCP server lets you:
 
 ## Prerequisites
 
-- Node.js 18+
+- Node.js 22.12.0 or later
 - [Pi-hole](https://pi-hole.net) v6 with API enabled
 - Pi-hole app password (generated in Pi-hole settings)
 - Network access to Pi-hole from your machine
