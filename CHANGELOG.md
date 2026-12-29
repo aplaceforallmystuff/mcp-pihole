@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+- Raised the minimum Node.js version to 22.12.0.
+- Updated dependencies to address npm audit findings.
+
 ## [1.1.0] - 2025-11-29
 
 ### Added
